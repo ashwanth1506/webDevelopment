@@ -1,0 +1,115 @@
+<style>
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(255, 255, 255);
+    font-family: sans-serif;
+  }
+
+
+  table {
+    
+    align-items: center;
+    width: 100%;
+    height: 40%;
+    border-collapse: collapse;
+    margin: 20% auto;
+  }
+  td {
+    border: 1px solid #6e6868;
+    padding: 10px;
+    text-align: center;
+    min-width: 40px;
+    font-family: sans-serif;
+    user-select: none;
+    letter-spacing: 5px;
+  }
+
+    td:hover {
+        background-color: #e1ff00;
+    }
+   
+</style>
+<html>
+    <center>
+        <h1>KeyBoard Tester</h1>
+        <p><i>Test your keyboard here</i></p>
+        <h4 id="print"></h4>
+    </center>
+</html>
+<table>
+  <tr>
+    <td id="Escape">Esc</td>
+    <td id="F1">F1</td><td id="F2">F2</td><td id="F3">F3</td><td id="F4">F4</td>
+    <td id="F5">F5</td><td id="F6">F6</td><td id="F7">F7</td><td id="F8">F8</td>
+    <td id="F9">F9</td><td id="F10">F10</td><td id="F11">F11</td><td id="F12">F12</td>
+    <td id="PrintScreen">PrtSc</td><td id="Pause">Pause</td><td id="Delete">Del</td><td id="Home">Home</td><td colspan="4" id="NumpadEnter">Enter</td>
+  </tr>
+  <tr>
+    <td id="Backquote">` ~</td>
+    <td id="Digit1">1 !</td><td id="Digit2">2 @</td><td id="Digit3">3 #</td><td id="Digit4">4 $</td>
+    <td id="Digit5">5 %</td><td id="Digit6">6 ^</td><td id="Digit7">7 &</td><td id="Digit8">8 *</td>
+    <td id="Digit9">9 (</td><td id="Digit0">0 )</td><td id="Minus">- _</td><td id="Equal">= +</td>
+    <td id="Backspace" colspan="2">Backspace</td><td id="Numpad7">7</td>
+    <td id="Numpad8">8</td>
+    <td id="Numpad9">9</td>
+  </tr>
+  <tr>
+    <td id="Tab" colspan="1.5">Tab</td>
+    <td id="KeyQ">Q</td><td id="KeyW">W</td><td id="KeyE">E</td><td id="KeyR">R</td>
+    <td id="KeyT">T</td><td id="KeyY">Y</td><td id="KeyU">U</td><td id="KeyI">I</td>
+    <td id="KeyO">O</td><td id="KeyP">P</td><td id="BracketLeft">[</td><td id="BracketRight">]</td>
+    <td id="Backslash">\</td><td id="PageUp">PgUp</td> <td id="Numpad4">4</td>
+    <td id="Numpad5">5</td>
+    <td id="Numpad6">6</td>
+  </tr>
+  <tr>
+    <td id="CapsLock" colspan="1.5">Caps</td>
+    <td id="KeyA">A</td><td id="KeyS">S</td><td id="KeyD">D</td><td id="KeyF">F</td>
+    <td id="KeyG">G</td><td id="KeyH">H</td><td id="KeyJ">J</td><td id="KeyK">K</td>
+    <td id="KeyL">L</td><td id="Semicolon">;</td><td id="Quote">'</td>
+    <td id="Enter" colspan="2">Enter</td><td id="PageDown">PgDn</td> <td id="Numpad1">1</td>
+    <td id="Numpad2">2</td>
+    <td id="Numpad3">3</td>
+  </tr>
+  <tr>
+    <td id="ShiftLeft" colspan="2">Shift</td>
+    <td id="KeyZ">Z</td><td id="KeyX">X</td><td id="KeyC">C</td><td id="KeyV">V</td>
+    <td id="KeyB">B</td><td id="KeyN">N</td><td id="KeyM">M</td><td id="Comma">,</td>
+    <td id="Period">.</td><td id="Slash">/</td>
+    <td>Win</td>
+    <td id="ArrowUp">↑</td>
+    <td id="ShiftRight" colspan="2" style="width: 1px;">Shift</td><td id="NumpadDecimal">.</td>
+    <td id="NumpadAdd">+</td>
+  </tr>
+  <tr>
+    <td id="ControlLeft">Ctrl</td><td id="MetaLeft">Win</td><td id="AltLeft">Alt</td>
+    <td id="Space" colspan="6">Space</td>
+    <td id="AltRight">Alt</td><td id="ContextMenu">Menu</td>
+    <td id="ControlRight">Ctrl</td><td id="ArrowLeft">←</td><td id="ArrowDown">↓</td><td id="ArrowRight">→</td><td id="Insert">Ins</td><td id="NumpadSubtract">-</td><td id="NumpadSubtract">-</td>
+  </tr>
+  <tr>
+    
+    
+    
+  </tr>
+</table>
+<script>
+    let print = document.getElementById("print");
+    document.addEventListener('keydown', function() {
+        
+        const keyCode = event.code;
+        const element = document.getElementById(keyCode);
+        if (element) {
+            element.style.color = "black";
+            element.style.backgroundColor = "green";
+            element.style.fontSize = "20px";
+            print.innerHTML = `You pressed: <b>${keyCode}</b>`;
+
+
+        }
+    });
+
+
+</script>
